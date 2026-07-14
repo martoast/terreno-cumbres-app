@@ -225,7 +225,7 @@
             </div>
 
             <div class="mt-14 border-t border-sand-50/10 pt-8 text-xs leading-relaxed text-sand-200/50">
-                <p>© {{ date('Y') }} City Inmobiliaria · Terreno Cumbres de Juárez. Todos los derechos reservados. · Aviso de Privacidad <span class="text-sand-200/30">· v1.0.1</span></p>
+                <p>© {{ date('Y') }} City Inmobiliaria · Terreno Cumbres de Juárez. Todos los derechos reservados. · Aviso de Privacidad <span class="text-sand-200/30">· v1.0.2</span></p>
                 <p class="mt-2">
                     Las imágenes, diagramas, planos y representaciones arquitectónicas mostradas pueden ser ilustrativas. El anteproyecto está sujeto a modificaciones,
                     validaciones, permisos y desarrollo ejecutivo. La información, medidas, precio, condiciones y disponibilidad están sujetos a confirmación y pueden

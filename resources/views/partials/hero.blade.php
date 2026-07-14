@@ -25,23 +25,5 @@
         <p class="mx-auto mt-5 max-w-xl text-sm leading-relaxed text-sand-100/90 drop-shadow-[0_2px_16px_rgba(15,27,20,0.8)] sm:text-base">
             Terreno de uso habitacional unifamiliar en Paseo Cumbres de Maltrata, con anteproyecto arquitectónico, estudio geotécnico y detalle de curvas de nivel.
         </p>
-        <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row sm:items-center">
-            <a href="#contacto" class="eyebrow inline-flex items-center justify-center rounded-full bg-wood-500 px-8 py-4 text-[0.7rem] text-sand-50 transition-colors hover:bg-wood-400">Solicitar información</a>
-            <a href="#terreno" class="eyebrow inline-flex items-center justify-center rounded-full border border-sand-50/40 px-8 py-4 text-[0.7rem] text-sand-50 backdrop-blur-[2px] transition-colors hover:bg-sand-50/10">Conocer el terreno</a>
-        </div>
-        {{-- Datos destacados --}}
-        <dl class="mx-auto mt-10 grid max-w-3xl grid-cols-2 gap-x-6 gap-y-4 border-t border-sand-50/20 pt-6 sm:grid-cols-4">
-            @foreach ([
-                ['n' => '1,027 m²', 'l' => 'Superficie'],
-                ['n' => 'Unifamiliar', 'l' => 'Uso habitacional'],
-                ['n' => 'Escriturable', 'l' => 'Listo para escriturar'],
-                ['n' => 'Anteproyecto', 'l' => 'Arquitectónico'],
-            ] as $stat)
-                <div class="text-center">
-                    <dt class="display text-lg font-light text-sand-50 drop-shadow-[0_1px_10px_rgba(15,27,20,0.8)] sm:text-xl">{{ $stat['n'] }}</dt>
-                    <dd class="eyebrow mt-1 text-[0.5rem] text-sand-100/80">{{ $stat['l'] }}</dd>
-                </div>
-            @endforeach
-        </dl>
     </div>
 </section>
