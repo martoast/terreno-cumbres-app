@@ -1,7 +1,7 @@
 {{-- City Inmobiliaria logo + divider + property name (header composition per brief).
-     variant 'white' → fixed light version (footer, preloader)
-     variant 'auto'  → nav crossfade: the white logo flips dark via brightness(0)
-                       when the navbar turns solid (Alpine `navSolid`/`navOpen`). --}}
+     variant 'white' → full version: two-line property name (footer, preloader)
+     variant 'auto'  → compact nav version: single-line "Cumbres de Juárez";
+                       the white logo flips dark via brightness(0) on solid nav. --}}
 @php
     $variant = $variant ?? 'white';
     $auto = $variant === 'auto';
@@ -14,10 +14,12 @@
         @if ($auto) :class="navSolid || navOpen ? '[filter:brightness(0)]' : ''" @endif
     >
     <span class="h-8 w-px shrink-0 lg:h-9 {{ $auto ? 'bg-current opacity-25' : 'bg-sand-50/25' }}"></span>
-    <span class="flex flex-col leading-none">
-        <span class="display whitespace-nowrap text-[0.72rem] font-light uppercase tracking-[0.12em] lg:text-[0.8rem]">
-            <span class="hidden sm:inline">Terreno </span>Cumbres de Juárez
+    @if ($auto)
+        <span class="display whitespace-nowrap text-[0.72rem] font-light uppercase tracking-[0.12em] lg:text-[0.8rem]">Cumbres de Juárez</span>
+    @else
+        <span class="flex flex-col leading-none">
+            <span class="display whitespace-nowrap text-[0.72rem] font-light uppercase tracking-[0.12em] lg:text-[0.8rem]">Terreno Cumbres de Juárez</span>
+            <span class="eyebrow mt-1 whitespace-nowrap text-[0.45rem] tracking-[0.3em] text-wood-400">Paseo Cumbres de Maltrata</span>
         </span>
-        <span class="eyebrow mt-1 hidden whitespace-nowrap text-[0.45rem] tracking-[0.3em] text-wood-400 sm:block">Paseo Cumbres de Maltrata</span>
-    </span>
+    @endif
 </span>
