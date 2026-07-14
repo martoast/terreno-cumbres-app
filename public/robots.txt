@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://terreno-cumbres-juarez.netlify.app/sitemap.xml
