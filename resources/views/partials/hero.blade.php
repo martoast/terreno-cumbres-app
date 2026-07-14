@@ -11,7 +11,8 @@
                 fetchpriority="high"
             >
         </picture>
-        <div class="absolute inset-0 bg-gradient-to-t from-pine-950/85 via-pine-950/20 to-pine-950/30"></div>
+        <div class="absolute inset-0 bg-pine-950/30"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-pine-950/90 via-pine-950/45 to-pine-950/30"></div>
     </div>
 
     {{-- Copy --}}
