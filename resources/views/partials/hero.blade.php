@@ -23,8 +23,5 @@
         <h1 class="display mt-4 text-4xl font-light leading-[1.08] text-sand-50 drop-shadow-[0_2px_28px_rgba(15,27,20,0.7)] sm:text-5xl lg:text-6xl">
             1,027 m² para desarrollar una residencia con <span class="accent-italic">identidad propia</span>
         </h1>
-        <p class="mx-auto mt-5 max-w-xl text-sm leading-relaxed text-sand-100/90 drop-shadow-[0_2px_16px_rgba(15,27,20,0.8)] sm:text-base">
-            Terreno de uso habitacional unifamiliar en Paseo Cumbres de Maltrata, con anteproyecto arquitectónico, estudio geotécnico y detalle de curvas de nivel.
-        </p>
     </div>
 </section>
