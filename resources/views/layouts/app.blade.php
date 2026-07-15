@@ -236,16 +236,16 @@
     </footer>
 
     {{-- ============================== FLOATING ACTIONS ============================== --}}
-    <div class="fixed right-4 top-1/2 z-40 flex -translate-y-1/2 flex-col items-center gap-3 sm:right-6">
+    <div class="fixed right-3 top-1/2 z-40 flex -translate-y-1/2 flex-col items-center gap-2.5 sm:right-6 sm:gap-3">
         {{-- Maps --}}
         <a href="{{ $mapsUrl }}" target="_blank" rel="noopener" aria-label="Ver ubicación en Google Maps"
-            class="flex h-12 w-12 items-center justify-center rounded-full bg-pine-900 text-sand-50 shadow-lg shadow-ink/20 transition-transform duration-300 hover:scale-110">
-            <svg viewBox="0 0 24 24" class="h-6 w-6 fill-current"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            class="flex h-10 w-10 items-center justify-center rounded-full bg-pine-900 text-sand-50 shadow-lg shadow-ink/20 transition-transform duration-300 hover:scale-110 sm:h-12 sm:w-12">
+            <svg viewBox="0 0 24 24" class="h-5 w-5 fill-current sm:h-6 sm:w-6"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
         </a>
         {{-- Contacto (formulario) --}}
         <a href="#contacto" aria-label="Ir al formulario de contacto"
             class="flex h-14 w-14 items-center justify-center rounded-full bg-wood-500 shadow-lg shadow-ink/20 transition-transform duration-300 hover:scale-110">
-            <svg viewBox="0 0 24 24" class="h-7 w-7 fill-white"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+            <svg viewBox="0 0 24 24" class="h-5 w-5 fill-white sm:h-7 sm:w-7"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
         </a>
         {{-- TODO: botón flotante de WhatsApp — activar cuando exista el número comercial:
         @if ($waNumber)
