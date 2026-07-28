@@ -5,7 +5,6 @@
     $docs = [
         ['src' => asset('images/cumbres-aereo-poligono.jpg'), 't' => 'Vista aérea con el polígono delimitado — representación ilustrativa'],
         ['src' => asset('images/cumbres-aereo.jpg'), 't' => 'Vista aérea del predio y su entorno'],
-        ['src' => asset('images/cumbres-terreno.jpg'), 't' => 'El terreno a nivel de calle'],
     ];
 @endphp
 

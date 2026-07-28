@@ -1,10 +1,9 @@
 {{-- ============================== GALERÍA DEL TERRENO ============================== --}}
 @php
     $galeria = [
-        ['img' => 'cumbres-aereo.jpg',          't' => 'Vista aérea del terreno delimitado', 'span' => 'lg:col-span-2 lg:row-span-2'],
-        ['img' => 'cumbres-aereo-poligono.jpg', 't' => 'Vista cenital del polígono', 'span' => ''],
-        ['img' => 'cumbres-aereo-cercano.jpg',  't' => 'El entorno inmediato', 'span' => ''],
-        ['img' => 'cumbres-terreno.jpg',        't' => 'El terreno a nivel de calle', 'span' => 'lg:col-span-2'],
+        ['img' => 'cumbres-aereo.jpg',          't' => 'Vista aérea del terreno delimitado', 'span' => 'col-span-2 lg:row-span-2'],
+        ['img' => 'cumbres-aereo-poligono.jpg', 't' => 'Vista cenital del polígono', 'span' => 'lg:row-span-2'],
+        ['img' => 'cumbres-aereo-cercano.jpg',  't' => 'El entorno inmediato', 'span' => 'lg:row-span-2'],
     ];
     $lb = collect($galeria)->map(fn ($e) => ['src' => asset('images/' . $e['img']), 't' => $e['t']])->values();
 @endphp

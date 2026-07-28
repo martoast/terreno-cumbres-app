@@ -1,9 +1,8 @@
 {{-- ============================== CTA FINAL ============================== --}}
-<section class="grain relative flex min-h-[80svh] items-center overflow-hidden bg-pine-950">
+<section class="grain bg-elegant-pine relative flex min-h-[80svh] items-center overflow-hidden">
     <div class="absolute inset-0">
-        <img src="{{ asset('images/cumbres-terreno.jpg') }}" alt="El terreno en Cumbres de Juárez al atardecer" loading="lazy"
-            class="h-full w-full object-cover object-center">
-        <div class="absolute inset-0 bg-gradient-to-t from-pine-950/90 via-pine-950/45 to-pine-950/55"></div>
+        {{-- Sutil viñeta radial para centrar la atención en el texto --}}
+        <div class="absolute inset-0 bg-[radial-gradient(80%_75%_at_50%_50%,transparent,rgba(15,27,20,0.5))]"></div>
     </div>
     <div class="relative mx-auto max-w-3xl px-6 text-center lg:px-10">
         <div class="reveal-group">

@@ -1,10 +1,8 @@
 {{-- ============================== POTENCIAL RESIDENCIAL (banda protagonista) ============================== --}}
-<section class="grain relative flex min-h-[80svh] items-end overflow-hidden bg-pine-950">
+<section class="grain bg-elegant-pine relative flex min-h-[80svh] items-end overflow-hidden">
     <div class="absolute inset-0">
-        <img src="{{ asset('images/cumbres-terreno.jpg') }}" alt="El terreno delimitado al atardecer, con vista hacia Tijuana" loading="lazy"
-            class="h-full w-full object-cover">
-        <div class="absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-black/80 via-black/35 to-transparent"></div>
-        <div class="absolute inset-0 bg-gradient-to-r from-pine-950/65 via-pine-950/20 to-transparent"></div>
+        {{-- Sutil viñeta inferior para que el texto resalte sobre el fondo con textura --}}
+        <div class="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-pine-950/70 via-pine-950/20 to-transparent"></div>
     </div>
     <div class="relative mx-auto w-full max-w-7xl px-6 pb-20 lg:px-10">
         <div class="reveal-group max-w-xl">
