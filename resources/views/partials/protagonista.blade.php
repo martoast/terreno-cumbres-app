@@ -1,8 +1,10 @@
 {{-- ============================== POTENCIAL RESIDENCIAL (banda protagonista) ============================== --}}
-<section class="grain bg-elegant-pine relative flex min-h-[80svh] items-end overflow-hidden">
+<section class="grain relative flex min-h-[80svh] items-end overflow-hidden bg-pine-950">
     <div class="absolute inset-0">
-        {{-- Sutil viñeta inferior para que el texto resalte sobre el fondo con textura --}}
-        <div class="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-pine-950/70 via-pine-950/20 to-transparent"></div>
+        <img src="{{ asset('images/cumbres-render-nocturno.jpg') }}" alt="Render de una residencia con terraza y alberca al atardecer — el potencial del terreno en Cumbres de Juárez" loading="lazy"
+            class="h-full w-full object-cover">
+        <div class="absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-pine-950/85 via-pine-950/40 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-pine-950/60 via-pine-950/15 to-transparent"></div>
     </div>
     <div class="relative mx-auto w-full max-w-7xl px-6 pb-20 lg:px-10">
         <div class="reveal-group max-w-xl">

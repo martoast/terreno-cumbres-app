@@ -109,36 +109,43 @@
     --font-sans: 'Titling Gothic Normal', ui-sans-serif, system-ui, sans-serif;
     --font-delight: 'Delight', ui-sans-serif, system-ui, sans-serif;
 
-    /* Sand / warm white & beige — page backgrounds */
-    --color-sand-50: #faf8f4;
-    --color-sand-100: #f4f0e7;
-    --color-sand-200: #e9e1d2;
-    --color-sand-300: #d9cbb2;
-    --color-sand-400: #c3ab85;
+    /* City Inmobiliaria — brand tokens.
+       Azul marino #021637 (bandas oscuras, footer, botones) ·
+       Azul claro #C0E1FF (acento y secciones que antes eran crema) · Blanco. */
+    --color-city-blue: #021637;
+    --color-city-light: #C0E1FF;
+    --color-city-white: #ffffff;
 
-    /* Verde profundo — dark bands, footer, deep accents */
-    --color-pine-300: #a8bfae;
-    --color-pine-400: #7c9a84;
-    --color-pine-500: #5c7a64;
-    --color-pine-600: #45604c;
-    --color-pine-700: #354b3b;
-    --color-pine-800: #26382c;
-    --color-pine-900: #19281f;
-    --color-pine-950: #0f1b14;
+    /* Sand → blancos fríos y azul claro (antes crema) — page backgrounds */
+    --color-sand-50: #ffffff;
+    --color-sand-100: #C0E1FF;
+    --color-sand-200: #e1effb;
+    --color-sand-300: #b9d5f0;
+    --color-sand-400: #8fb4dc;
 
-    /* Madera — the warm accent (CTAs, eyebrows on dark) */
-    --color-wood-300: #dcc09b;
-    --color-wood-400: #c8a173;
-    --color-wood-500: #ad8354;
-    --color-wood-600: #8e6941;
+    /* Pine → escala azul marino City — dark bands, footer, deep accents */
+    --color-pine-300: #7ea6d6;
+    --color-pine-400: #3f6fb0;
+    --color-pine-500: #1a4a8f;
+    --color-pine-600: #0e2f66;
+    --color-pine-700: #0a2a5e;
+    --color-pine-800: #06224d;
+    --color-pine-900: #041d42;
+    --color-pine-950: #021637;
 
-    /* Supporting neutrals */
-    --color-stone-warm: #a49b8c;
-    --color-beige: #efe6d6;
+    /* Wood → acento City: azul royal para CTAs (visible sobre claro y oscuro) + azul claro */
+    --color-wood-300: #C0E1FF;
+    --color-wood-400: #2f66ad;
+    --color-wood-500: #1a4a8f;
+    --color-wood-600: #12356b;
 
-    /* Ink — warm charcoal text, never pure black */
-    --color-ink: #232019;
-    --color-ink-soft: #5c564a;
+    /* Supporting neutrals — enfriados a gris-azul */
+    --color-stone-warm: #8aa0b8;
+    --color-beige: #C0E1FF;
+
+    /* Ink — azul carbón para texto, nunca negro puro */
+    --color-ink: #16202e;
+    --color-ink-soft: #48566a;
 
     --tracking-eyebrow: 0.22em;
 }
@@ -314,9 +321,9 @@ body {
     background-color: var(--color-pine-950);
     background-image:
         repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.016) 0 1px, transparent 1px 24px),
-        radial-gradient(115% 85% at 12% -5%, rgba(173, 131, 84, 0.16), transparent 55%),
-        radial-gradient(120% 100% at 105% 108%, rgba(92, 122, 100, 0.20), transparent 60%),
-        linear-gradient(158deg, var(--color-pine-900), var(--color-pine-950) 55%, #0b160f);
+        radial-gradient(115% 85% at 12% -5%, rgba(192, 225, 255, 0.12), transparent 55%),
+        radial-gradient(120% 100% at 105% 108%, rgba(63, 111, 176, 0.22), transparent 60%),
+        linear-gradient(158deg, var(--color-pine-900), var(--color-pine-950) 55%, #010b1c);
 }
 
 /* ------------------------------------------------------------------

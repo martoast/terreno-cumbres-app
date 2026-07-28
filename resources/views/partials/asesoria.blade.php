@@ -1,5 +1,11 @@
 {{-- ============================== CONTACTO ============================== --}}
-<section id="contacto" class="bg-beige py-24 lg:py-32">
+@php
+    // Parametrizado para incluir el formulario dos veces con ids únicos.
+    $anchor = $anchor ?? 'contacto';  // ancla de la sección (#contacto = formulario principal)
+    $sid    = $sid    ?? 'interes';   // id del <select> (el principal lo usan los CTAs del sitio)
+    $uid    = $uid    ?? '';          // sufijo para ids de botones
+@endphp
+<section id="{{ $anchor }}" class="bg-beige py-24 lg:py-32">
     <div class="mx-auto max-w-xl px-6 lg:px-10">
         <div class="reveal-group text-center">
             <p class="eyebrow text-wood-500">Contacto</p>
@@ -18,7 +24,7 @@
                 class="w-full rounded-xl border-ink/10 bg-sand-50 px-4 py-3.5 text-sm focus:border-wood-400 focus:ring-wood-400">
             <input type="email" name="email" placeholder="Correo electrónico" required autocomplete="email"
                 class="w-full rounded-xl border-ink/10 bg-sand-50 px-4 py-3.5 text-sm focus:border-wood-400 focus:ring-wood-400">
-            <select name="interes" id="interes" required
+            <select name="interes" id="{{ $sid }}" required
                 class="w-full rounded-xl border-ink/10 bg-sand-50 px-4 py-3.5 text-sm text-ink focus:border-wood-400 focus:ring-wood-400">
                 <option value="" disabled selected>¿Qué te interesa?</option>
                 <option>Conocer el precio</option>
@@ -37,11 +43,13 @@
                 <span>Acepto ser contactado por City Inmobiliaria vía llamada, mensaje o correo electrónico y confirmo haber leído el Aviso de Privacidad.</span>
             </label>
 
-            <div class="pt-2">
-                <button type="submit" id="cta-enviar"
-                    class="eyebrow w-full rounded-full bg-wood-500 px-8 py-4 text-[0.7rem] text-sand-50 transition-colors hover:bg-wood-400">Enviar solicitud</button>
+            <div class="flex flex-col gap-3 pt-2 sm:flex-row">
+                <button type="submit" id="cta-enviar{{ $uid }}"
+                    class="eyebrow flex-1 rounded-full bg-wood-500 px-8 py-4 text-[0.7rem] text-sand-50 transition-colors hover:bg-wood-400">Enviar solicitud</button>
+                {{-- Llamada directa al número comercial de City Inmobiliaria (enlace tel:, no envía el formulario) --}}
+                <a href="tel:+526641158106" id="cta-llamar{{ $uid }}"
+                    class="eyebrow flex flex-1 items-center justify-center rounded-full border border-wood-500 px-8 py-4 text-center text-[0.7rem] text-wood-500 transition-colors hover:bg-wood-500 hover:text-sand-50">Llamar ahora</a>
             </div>
-            {{-- TODO: botones de WhatsApp y llamada — pendiente el número comercial de City Inmobiliaria --}}
             <p class="pt-2 text-center text-[0.7rem] leading-relaxed text-ink-soft/70">Tu información será tratada con privacidad y utilizada únicamente para darte seguimiento.</p>
         </form>
     </div>

@@ -6,6 +6,8 @@
     @include('partials.video')
     @include('partials.protagonista')
     @include('partials.medidas')
+    {{-- Formulario de contacto duplicado (ids únicos) antes de Anteproyecto --}}
+    @include('partials.asesoria', ['anchor' => 'contacto-top', 'sid' => 'interes-top', 'uid' => '-top'])
     @include('partials.anteproyecto')
     @include('partials.info-tecnica')
     @include('partials.condiciones')
