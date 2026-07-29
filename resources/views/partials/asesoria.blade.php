@@ -5,12 +5,12 @@
     $sid    = $sid    ?? 'interes';   // id del <select> (el principal lo usan los CTAs del sitio)
     $uid    = $uid    ?? '';          // sufijo para ids de botones
 @endphp
-<section id="{{ $anchor }}" class="bg-beige py-24 lg:py-32">
+<section id="{{ $anchor }}" class="bg-pine-950 py-24 lg:py-32">
     <div class="mx-auto max-w-xl px-6 lg:px-10">
         <div class="reveal-group text-center">
-            <p class="eyebrow text-wood-500">Contacto</p>
-            <h2 class="display mt-5 text-4xl font-light text-ink sm:text-5xl">Solicita información sobre la <span class="accent-italic">propiedad</span></h2>
-            <p class="mx-auto mt-5 max-w-lg text-lg leading-relaxed text-ink-soft">Déjanos tus datos y un asesor de City Inmobiliaria te contactará para compartir precio, documentación disponible y opciones para conocer el terreno.</p>
+            <p class="eyebrow text-wood-300">Contacto</p>
+            <h2 class="display mt-5 text-4xl font-light text-sand-50 sm:text-5xl">Solicita información sobre la <span class="accent-italic">propiedad</span></h2>
+            <p class="mx-auto mt-5 max-w-lg text-lg leading-relaxed text-sand-100/85">Déjanos tus datos y un asesor de City Inmobiliaria te contactará para compartir precio, documentación disponible y opciones para conocer el terreno.</p>
         </div>
 
         <form name="asesoria" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/gracias.html"

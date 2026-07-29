@@ -8,7 +8,7 @@
     ];
 @endphp
 
-<section id="medidas" class="bg-sand-100 py-24 lg:py-32"
+<section id="medidas" class="bg-sand-50 py-24 lg:py-32"
     x-data="gallery(@js(collect($docs)))"
     @keydown.escape.window="open = false"
     @keydown.arrow-right.window="open && next()"

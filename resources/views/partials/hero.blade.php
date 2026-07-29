@@ -17,10 +17,14 @@
 
     {{-- Copy --}}
     <div class="reveal-group is-revealed relative z-10 mx-auto w-full max-w-5xl px-6 pb-28 text-center sm:pb-16">
-        <p class="eyebrow text-[0.7rem] text-sand-50 drop-shadow-[0_2px_12px_rgba(15,27,20,0.9)]">
-            Terreno residencial en Cumbres de Juárez
+        {{-- Título principal grande + subtítulo (reemplazan el eyebrow anterior) --}}
+        <p class="display text-5xl font-light uppercase leading-[1.02] tracking-[0.04em] text-sand-50 drop-shadow-[0_2px_28px_rgba(2,22,55,0.75)] sm:text-6xl lg:text-7xl">
+            Cumbres de Juárez
         </p>
-        <h1 class="display mt-4 text-4xl font-light leading-[1.08] text-sand-50 drop-shadow-[0_2px_28px_rgba(15,27,20,0.7)] sm:text-5xl lg:text-6xl">
+        <p class="eyebrow mt-5 text-[0.72rem] text-sand-50/90 drop-shadow-[0_2px_12px_rgba(2,22,55,0.9)]">
+            Terreno con anteproyecto incluido
+        </p>
+        <h1 class="display mt-6 text-4xl font-light leading-[1.08] text-sand-50 drop-shadow-[0_2px_28px_rgba(15,27,20,0.7)] sm:text-5xl lg:text-6xl">
             1,027 m² para desarrollar una residencia con <span class="accent-italic">identidad propia</span>
         </h1>
     </div>

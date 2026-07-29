@@ -116,9 +116,9 @@
     --color-city-light: #C0E1FF;
     --color-city-white: #ffffff;
 
-    /* Sand → blancos fríos y azul claro (antes crema) — page backgrounds */
+    /* Sand → blancos fríos (antes crema). Azul MUY claro, casi blanco, para fondos suaves */
     --color-sand-50: #ffffff;
-    --color-sand-100: #C0E1FF;
+    --color-sand-100: #eef4fc;
     --color-sand-200: #e1effb;
     --color-sand-300: #b9d5f0;
     --color-sand-400: #8fb4dc;
@@ -141,7 +141,7 @@
 
     /* Supporting neutrals — enfriados a gris-azul */
     --color-stone-warm: #8aa0b8;
-    --color-beige: #C0E1FF;
+    --color-beige: #eef4fc;
 
     /* Ink — azul carbón para texto, nunca negro puro */
     --color-ink: #16202e;

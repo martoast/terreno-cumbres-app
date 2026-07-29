@@ -8,7 +8,7 @@
     $lb = collect($galeria)->map(fn ($e) => ['src' => asset('images/' . $e['img']), 't' => $e['t']])->values();
 @endphp
 
-<section id="galeria" class="bg-sand-100 py-24 lg:py-32"
+<section id="galeria" class="bg-sand-50 py-24 lg:py-32"
     x-data="gallery(@js($lb))"
     @keydown.escape.window="open = false"
     @keydown.arrow-right.window="open && next()"
