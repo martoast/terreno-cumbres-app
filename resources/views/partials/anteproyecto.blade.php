@@ -1,7 +1,8 @@
 {{-- ============================== ANTEPROYECTO ARQUITECTÓNICO ============================== --}}
 @php
     $renders = [
-        ['img' => 'cumbres-render-alberca.jpg',  't' => 'Terraza y alberca — render ilustrativo', 'span' => 'lg:col-span-2 lg:row-span-2'],
+        ['img' => 'cumbres-render-fachada.jpg',  't' => 'Fachada principal — render ilustrativo', 'span' => 'lg:col-span-2 lg:row-span-2'],
+        ['img' => 'cumbres-render-alberca.jpg',  't' => 'Terraza y alberca — render ilustrativo', 'span' => 'lg:col-span-2'],
         ['img' => 'cumbres-render-sala.jpg',     't' => 'Estancia principal — render ilustrativo', 'span' => ''],
         ['img' => 'cumbres-render-patio.jpg',    't' => 'Patio y fachada interior — render ilustrativo', 'span' => ''],
         ['img' => 'cumbres-render-terraza.jpg',  't' => 'Terraza cubierta — render ilustrativo', 'span' => 'lg:col-span-2'],
